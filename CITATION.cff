@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "geoai-buffer-decomposition: composition and proximity effects of buffers in spatial cross-validation"
+authors:
+  - family-names: Khan
+    given-names: Farhan
+    affiliation: "Rungta College of Engineering and Technology, Bhilai, India"
+  - family-names: Rehman
+    given-names: Minhaj Ahemad
+    affiliation: "St. Vincent Pallotti College of Engineering and Technology, Nagpur, India"
+version: 1.0.0
+date-released: 2026-12-22
+license: MIT
+repository-code: "https://github.com/<USERNAME>/geoai-buffer-decomposition"
